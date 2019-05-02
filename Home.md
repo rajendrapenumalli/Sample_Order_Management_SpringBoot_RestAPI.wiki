@@ -11,7 +11,12 @@
             Accept: text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8
             Accept-Encoding: gzip, deflate
             Connection: keep-alive
-
+      
+      Response
+            HTTP/1.1 200 
+            Content-Type: application/json;charset=UTF-8
+        Body
+      {"description":"Some test description","costInCents":200,"complete":false,"_links":{"self":{"href":"http://localhost:9090/order/1"},"update":{"href":"http://localhost:9090/order/1"},"delete":{"href":"http://localhost:9090/order/1"}},"id":1}
 
 ### Get Specified Order:
       Request
