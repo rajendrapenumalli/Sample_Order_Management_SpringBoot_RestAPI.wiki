@@ -1,57 +1,51 @@
-Spring Boot REST API Jar  @: order-rest-backend-0.0.1-SNAPSHOT.jar
-Spring Boot REST API Jar Located @: 
-Command to Start REST API : java -jar order-rest-backend-0.0.1-SNAPSHOT.jar --server.port=9090
-Sample Requests:
-       Get All Orders:
+* Spring Boot REST API Jar  @: order-rest-backend-0.0.1-SNAPSHOT.jar
+* Spring Boot REST API Jar Located @: [download_jar](https://github.com/rajendrapenumalli/Sample_Order_Management_SpringBoot_RestAPI/blob/master/jar/order-rest-backend-0.0.1-SNAPSHOT.jar)
+* **Command to Start REST API** : _java -jar order-rest-backend-0.0.1-SNAPSHOT.jar --server.port=9090_
+
+## Sample Requests:
+       ### Get All Orders:
             Request
-        GET: http://localhost:9090/order
+             GET: http://localhost:9090/order
 
-Accept: text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8
-
-Accept-Encoding: gzip, deflate
-Connection: keep-alive
-
+             Accept: text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8
+             Accept-Encoding: gzip, deflate
+             Connection: keep-alive
 
 
 
-Get Specified Order:
+
+
+
+### Get Specified Order:
       Request
-GET  http://localhost:9090/order/1
+      GET  http://localhost:9090/order/1
 
-
-Accept: text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8
-Accept-Encoding: gzip, deflate
-Connection: keep-alive
-
-
+      Accept: text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8
+      Accept-Encoding: gzip, deflate
+      Connection: keep-alive
 
 
 
-Create Order:
+### Create Order:
        Request
-
        POST: http://localhost:9090/order
 
+       Content-Type: application/json
+       Connection: keep-alive
+       Content-Length: 60
 
-
-Content-Type: application/json
-
-Connection: keep-alive
-Content-Length: 60
-
-Body:
-    {"description": "Some test description", "costInCents": 200}
+        Body:
+              {"description": "Some test description", "costInCents": 200}
      
-       Response:
-                  HTTP/1.1 201 
-Content-Type: application/json;charset=UTF-8
-Transfer-Encoding: chunked
-Date: Thu, 02 May 2019 16:24:52 GMT
-  
+      Response:
+            HTTP/1.1 201 
+            Content-Type: application/json;charset=UTF-8
+            Transfer-Encoding: chunked
+
 
       
 
-Update Existing Order
+### Update Existing Order
 
       Request: 
 
@@ -78,10 +72,7 @@ Date: Thu, 02 May 2019 16:52:15 GMT
 
 
 
-
-
-
-Delete Oreder
+### Delete Order
 
    Request
 
