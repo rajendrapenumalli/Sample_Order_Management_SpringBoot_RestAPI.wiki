@@ -6,30 +6,30 @@
 
 ### Get All Orders:
       Request
-      GET: http://localhost:9090/order
+            GET: http://localhost:9090/order
 
-      Accept: text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8
-      Accept-Encoding: gzip, deflate
-      Connection: keep-alive
+            Accept: text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8
+            Accept-Encoding: gzip, deflate
+            Connection: keep-alive
 
 
 ### Get Specified Order:
       Request
-      GET  http://localhost:9090/order/1
+            GET  http://localhost:9090/order/1
 
-      Accept: text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8
-      Accept-Encoding: gzip, deflate
-      Connection: keep-alive
+            Accept: text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8
+            Accept-Encoding: gzip, deflate
+            Connection: keep-alive
 
 
 
 ### Create Order:
        Request
-       POST: http://localhost:9090/order
+            POST: http://localhost:9090/order
 
-       Content-Type: application/json
-       Connection: keep-alive
-       Content-Length: 60
+            Content-Type: application/json
+            Connection: keep-alive
+            Content-Length: 60
 
        Body:
               {"description": "Some test description", "costInCents": 200}
