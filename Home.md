@@ -2,8 +2,9 @@
 * Spring Boot REST API Jar Located @: [download_jar](https://github.com/rajendrapenumalli/Sample_Order_Management_SpringBoot_RestAPI/blob/master/jar/order-rest-backend-0.0.1-SNAPSHOT.jar)
 * **Command to Start REST API** : _java -jar order-rest-backend-0.0.1-SNAPSHOT.jar --server.port=9090_
 
-## Sample Requests:
-       ### Get All Orders:
+## Sample Requests
+
+### Get All Orders:
             Request
              GET: http://localhost:9090/order
 
@@ -46,41 +47,21 @@
       
 
 ### Update Existing Order
-
       Request: 
+             PUT http://localhost:9090/order/1
 
-                PUT http://localhost:9090/order/1
+             Content-Type: application/json
+             Connection: keep-alive
 
-           
-
-                Content-Type: application/json
-
-                Connection: keep-alive
-
-
-
-       Response:
-
-
-HTTP/1.1 200 
-
-Content-Type: application/json;charset=UTF-8
-
-Transfer-Encoding: chunked
-
-Date: Thu, 02 May 2019 16:52:15 GMT
-
+      Response:
+            HTTP/1.1 200 
+            Content-Type: application/json;charset=UTF-8
 
 
 ### Delete Order
-
-   Request
-
-    DELETE http://localhost:9090/order/1
-
+    Request:
+             DELETE http://localhost:9090/order/1
 
 
     Response
-
-HTTP/1.1 204 
-Date: Thu, 02 May 2019 16:28:17 GMT
+            HTTP/1.1 204 
